@@ -1,3 +1,5 @@
+<img src="icon.png" alt="OttoTrail icon" width="96" height="96">
+
 # ottotrail
 
 Releases of the `ottotrail` command line for [OttoTrail](https://ottotrail.ashternext.com).
